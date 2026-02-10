@@ -1,0 +1,68 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+ 
+ }
+ 
+ body{
+     margin: 20px;
+     text-align: center;
+     font-family: 'Times New Roman', Times, serif;
+     font-size: 22px;
+ }
+
+ 
+.container{
+     height: 210px;
+     max-width: 300px;
+     display: flex;
+     flex-direction: column;
+     border: 2px solid rgb(201, 189, 189);
+     border-radius: 20px;
+     border-bottom: 4px solid orange;
+     margin: 0 auto 1rem;
+     line-height: 1.5;
+     box-shadow: 2px 2px 5px gray;
+ }
+
+
+h3{
+   color: blue;
+}
+
+input, button{
+   font:inherit;
+   font-size: 16px;
+   text-align: center;
+   font-weight: bolder;
+}
+
+.fahrenheit, .celsius{
+   font-weight: bolder;
+}
+
+input{
+   margin: 0 auto 5px auto;
+}
+ 
+ .convert-btn{
+    background-color: red;
+    border-radius: 10px;
+    color: whitesmoke;
+    padding: 5px 15px;
+    border: none;
+    transition: 0.5s;
+ }
+ 
+.convert-btn:hover{
+     background-color: rgb(243, 156, 156);
+     color: whitesmoke;
+     /* blackgroundColor */
+ }
+ 
+ :active .convert-btn{
+    background-color: rgb(201, 99, 99);
+    color: whitesmoke;
+    opacity: 0.9;
+ }
